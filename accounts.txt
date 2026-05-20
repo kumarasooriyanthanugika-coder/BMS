@@ -1,0 +1,6 @@
+111200120041562|Thanurshan|1013880.0|Current|true
+111200120045698|Thanugi|2320.0|Savings|true
+111520125441352|S.Mathusan|170000.0|Savings|false
+102254635242589|Thamily|75000.0|Savings|true
+11132586955756|mathi|50.0|Current|true
+1113258|mathi|50.0|Current|true
